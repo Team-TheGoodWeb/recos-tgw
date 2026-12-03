@@ -452,6 +452,7 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
 .nextup .th{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-top:4px}
 .nextup .th i{display:block;aspect-ratio:2/3;border-radius:4px;background:linear-gradient(160deg,#1d2a55,#13307f)}
 .nextup .th i:nth-child(2){background:linear-gradient(160deg,#3a1d55,#6a2a5f)}
+@media print{nav.anchors,.tabs{display:none!important}[role=tabpanel][hidden]{display:block!important}[role=tabpanel]{break-inside:avoid;margin-bottom:18px}.phone,.laptop,.ad-ring,.fl,.mb-stack{animation:none!important}section.block{break-inside:auto}.card,.callout,.kpi,.fmt,.seg,.env{break-inside:avoid}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}.tbl-scroll{overflow:visible!important}.mc,footer,.concl{break-inside:avoid}footer{padding-top:28px!important;padding-bottom:20px!important}}
 </style>
 </head>
 <body>
@@ -575,8 +576,8 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
       <div class="glyph">■</div>
       <h3>Options pour amplifier</h3>
       <p class="desc">Sur une ou plusieurs vagues, en plus du socle : TV en replay ou audio.</p>
-      <div class="big num">dès 3 000 €<small>HT par vague</small></div>
-      <div class="lvls"><span class="lvl">myCANAL<em>Nouveau</em></span><span class="lvl">Audio Spotify &amp; Deezer<em>Nouveau</em></span><span class="lvl">Data Mastercard</span></div>
+      <div class="big num">10 000 €<small>HT par option</small></div>
+      <div class="lvls"><span class="lvl">myCANAL<em>Nouveau</em></span><span class="lvl">Spotify<em>Nouveau</em></span><span class="lvl">Data Mastercard</span></div>
       <div class="kpl"><small>Indicateurs suivis</small>TV : impressions, foyers touchés, répétition, complétion. Audio : écoutes 25 à 100 %, reach.</div>
     </div>
   </div>
@@ -640,8 +641,8 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
         <span class="ln">Disney+<small>Socle</small></span><span class="sp t"></span><span class="gap" style="grid-column:span 2"></span><span class="sp t"></span><span class="gap"></span><span class="sp t" style="grid-column:span 2"></span>
         <span class="ln">Prime Video<small>Socle</small></span><span class="sp t"></span><span class="gap" style="grid-column:span 2"></span><span class="sp t"></span><span class="gap"></span><span class="sp t" style="grid-column:span 2"></span>
         <span class="ln">Points de suivi<small>Mi-vague et fin de vague</small></span><span class="dot"><i class="mi"></i><i></i></span><span></span><span></span><span class="dot"><i class="mi"></i><i></i></span><span></span><span class="dot big" style="grid-column:span 2"><i class="mi"></i><i></i>Bilan annuel</span>
-        <span class="ln op">myCANAL<small>Option</small></span><span class="sp o"></span><span class="gap" style="grid-column:span 2"></span><span class="sp o"></span><span class="gap"></span><span class="sp o" style="grid-column:span 2"></span>
-        <span class="ln op">Audio Spotify &amp; Deezer<small>Option</small></span><span class="sp o"></span><span class="gap" style="grid-column:span 2"></span><span class="sp o"></span><span class="gap"></span><span class="sp o" style="grid-column:span 2"></span>
+        <span class="ln op">myCANAL<small>Option · novembre</small></span><span class="gap" style="grid-column:span 5"></span><span class="sp o" style="grid-column:span 2"></span>
+        <span class="ln op">Spotify<small>Option · 2 au 12 oct.</small></span><span class="gap" style="grid-column:span 5"></span><span class="sp o"></span><span></span>
       </div>
     </div>
   </div>
@@ -656,16 +657,17 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
 
 <section class="block" id="budgets">
   <div class="sec-head">
-    <div><div class="kicker"><span class="n">04</span>Budgets</div><h2>Deux hypothèses, la place de Netflix au choix</h2></div>
-    <p>Disney+ et Prime Video identiques. Seul Netflix change.</p>
+    <div><div class="kicker"><span class="n">04</span>Budgets</div><h2>Trois hypothèses, à arbitrer</h2></div>
+    <p>Prime Video identique partout. Netflix et Disney+ se concentrent ou s'étalent.</p>
   </div>
   <div class="tabs" role="tablist" aria-label="Hypothèses budgétaires">
     <button role="tab" id="t1" aria-controls="p1" aria-selected="true">Hypothèse 2 · recommandée</button>
     <button role="tab" id="t2" aria-controls="p2" aria-selected="false">Hypothèse 1</button>
+    <button role="tab" id="t3" aria-controls="p3" aria-selected="false">Hypothèse 3</button>
   </div>
 
   <div role="tabpanel" id="p1" aria-labelledby="t1">
-    <div class="sc-head"><h3>Hypothèse 2 · Netflix sur les 3 vagues · 94 500 € HT</h3><p>Présent à chaque temps fort, comme votre TV linéaire.</p></div>
+    <div class="sc-head"><h3>Hypothèse 2 · Netflix et Disney+ sur les 3 vagues · 94 500 € HT</h3><p>Présent à chaque temps fort, comme votre TV linéaire.</p></div>
     <div class="card">
       <div class="tbl-scroll"><table class="tbl num">
         <thead><tr><th>Vague</th><th>Plateforme</th><th>Budget</th><th>CPM</th><th>Impressions</th><th>Vues complètes</th><th>Individus touchés</th></tr></thead>
@@ -703,24 +705,59 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
       </table></div>
     </div>
   </div>
-  <p class="note">Budgets HT, hors création. Les volumes sont des prévisions de diffusion. Vues complètes à 97 % de complétion. Individus touchés estimés avec une répétition de 4 par vague et par plateforme, avant déduplication. CPM : Netflix 21,39 €, Disney+ 20,52 €, Prime Video 23 €, HT. Data femmes 25 à 59 ans, foyers avec enfants et géoloc incluses, sans frais d'activation.</p>
+
+  <div role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+    <div class="sc-head"><h3>Hypothèse 3 · Netflix sur les 3 vagues, Disney+ concentré en mars · 94 500 € HT</h3><p>Un mois de mars renforcé, Disney+ absent en juin et novembre.</p></div>
+    <div class="card">
+      <div class="tbl-scroll"><table class="tbl num">
+        <thead><tr><th>Vague</th><th>Plateforme</th><th>Budget</th><th>CPM</th><th>Impressions</th><th>Vues complètes</th><th>Individus touchés</th></tr></thead>
+        <tbody>
+          <tr><td>Mars</td><td class="l">Netflix</td><td>15 750 €</td><td>21,39 €</td><td>736 325</td><td>714 236</td><td>184 081</td></tr>
+          <tr><td>Mars</td><td class="l">Disney+</td><td>15 750 €</td><td>20,52 €</td><td>767 544</td><td>744 518</td><td>191 886</td></tr>
+          <tr><td>Mars</td><td class="l">Prime Video</td><td>10 500 €</td><td>23 €</td><td>456 522</td><td>442 826</td><td>114 130</td></tr>
+          <tr><td>Juin</td><td class="l">Netflix</td><td>15 750 €</td><td>21,39 €</td><td>736 325</td><td>714 236</td><td>184 081</td></tr>
+          <tr><td>Juin</td><td class="l">Prime Video</td><td>10 500 €</td><td>23 €</td><td>456 522</td><td>442 826</td><td>114 130</td></tr>
+          <tr><td>Novembre</td><td class="l">Netflix</td><td>15 750 €</td><td>21,39 €</td><td>736 325</td><td>714 236</td><td>184 081</td></tr>
+          <tr><td>Novembre</td><td class="l">Prime Video</td><td>10 500 €</td><td>23 €</td><td>456 522</td><td>442 826</td><td>114 130</td></tr>
+          <tr class="tot"><td>Total</td><td></td><td>94 500 €</td><td>21,74 €</td><td>4 346 085</td><td>4 215 704</td><td></td></tr>
+        </tbody>
+      </table></div>
+    </div>
+  </div>
+  <p class="note">Budgets HT, hors création. Les volumes sont des prévisions de diffusion. Vues complètes à 97 % de complétion. Individus touchés estimés avec une répétition de 4, par vague et par plateforme : ils ne s'additionnent pas entre vagues ni entre plateformes. CPM total = budget ÷ impressions × 1 000. CPM : Netflix 21,39 €, Disney+ 20,52 €, Prime Video 23 €, HT. Data incluse, sans frais d'activation.</p>
   <div class="band">
-    <div class="callout n"><div class="ic">D+</div><div><h4>Disney+ : 5 250 € par vague</h4><p>Exploitable tel quel. Pour plus d'impact, les 15 750 € passent sur mars : <b style="color:var(--white)">767 544 impressions</b> sur une seule vague.</p></div></div>
+    <div class="callout n"><div class="ic">◆</div><div><h4>Ciblage data retenu</h4><p>Femmes 25 à 59 ans, foyers avec enfants, géoloc à 30 km des 330 magasins, comme dans votre brief. Sans le critère enfants : même CPM, plus de volume disponible.</p></div></div>
     <div class="callout t"><div class="ic">✓</div><div><h4>Notre engagement</h4><p>Diffusion, plafond de répétition et optimisation. Volumes vérifiés avant chaque vague, résultats réels partagés à chaque bilan.</p></div></div>
   </div>
 
+
+  <div class="card" style="margin-top:18px">
+    <h3 style="font-size:18px;margin-bottom:4px">Équivalent e-GRP sur femmes 25 à 59 ans</h3>
+    <p class="muted" style="font-size:13.5px;margin-bottom:14px">Pour lire le streaming à côté de votre plan TV et radio.</p>
+    <div class="tbl-scroll"><table class="tbl num">
+      <thead><tr><th>Hypothèse</th><th>Mars</th><th>Juin</th><th>Novembre</th><th>Total</th></tr></thead>
+      <tbody>
+        <tr><td>Hypothèse 1</td><td>14,4</td><td>4,7</td><td>4,7</td><td>23,7</td></tr>
+        <tr><td>Hypothèse 2</td><td>9,5</td><td>9,5</td><td>9,5</td><td>28,6</td></tr>
+        <tr><td>Hypothèse 3</td><td>12,9</td><td>7,8</td><td>7,8</td><td>28,6</td></tr>
+        <tr><td>Option myCANAL</td><td></td><td></td><td>3,7</td><td>3,7</td></tr>
+      </tbody>
+    </table></div>
+    <p class="note">e-GRP = impressions sur cible ÷ univers × 100. Univers : environ 15,2 millions de femmes de 25 à 59 ans en France (Insee, 1er janvier 2026). Calcul à 100 % des impressions sur cible : appliquez votre propre taux d'affinité pour l'aligner sur votre méthode TV.</p>
+  </div>
   <div class="mc">
     <div class="mc-top">
-      <div><h3>Options pour amplifier</h3><p>Indépendantes, à ajouter au socle sur une ou plusieurs vagues. La data Mastercard affine la TV selon les dépenses réelles en habillement et en équipement de la maison.</p></div>
+      <div><h3>Options pour amplifier</h3><p>Indépendantes, à ajouter au socle. La data Mastercard affine la TV selon les dépenses réelles en habillement et en équipement de la maison.</p></div>
       <span class="opt">Hors budget de base</span>
     </div>
     <div class="tbl-scroll"><table class="tbl num">
-      <thead><tr><th>Option</th><th>Vagues</th><th>Budget</th><th>CPM</th><th>Impressions</th><th>CPM data Mastercard</th><th>Impressions avec data</th></tr></thead>
+      <thead><tr><th>Option</th><th>Période</th><th>Budget</th><th>CPM</th><th>Impressions</th><th>Complètes</th><th>Individus touchés</th></tr></thead>
       <tbody>
-        <tr><td>myCANAL</td><td class="l">3 × 3 500 €</td><td>10 500 €</td><td>30 €</td><td>350 000</td><td>35 €</td><td>300 000</td></tr>
-        <tr><td>Audio Spotify &amp; Deezer</td><td class="l">3 × 3 000 €</td><td>9 000 €</td><td>10 €</td><td>900 000</td><td>Non applicable</td><td>Non applicable</td></tr>
+        <tr><td>myCANAL</td><td class="l">29 oct. au 9 nov.</td><td>10 000 €</td><td>18 €</td><td>555 556</td><td>538 889</td><td>138 889</td></tr>
+        <tr><td>Spotify · spot 10 s</td><td class="l">2 au 12 oct.</td><td>10 000 €</td><td>10 €</td><td>1 000 000</td><td>850 000</td><td>250 000</td></tr>
       </tbody>
     </table></div>
+    <p class="note" style="margin-top:12px">Complètes : vues à 97 % pour myCANAL, écoutes à 85 % pour Spotify (taux constatés sur nos campagnes audio). Individus touchés avec une répétition de 4. Avec la data Mastercard, myCANAL passe à 23 € le CPM, soit 434 783 impressions. Non applicable à l'audio.</p>
   </div>
 </section>
 
@@ -745,8 +782,8 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
     <div class="card fmt"><div class="hd"><h3>myCANAL</h3><span class="b no">Option</span></div><dl>
       <dt>Formats</dt><dd>Spot 15 s, 16:9, 1920 × 1080 px, mp4</dd>
       <dt>KPIs</dt><dd class="kt"><span>Impressions</span><span>Foyers uniques</span><span>Répétition</span><span>Complétion 25 à 100 %</span></dd></dl></div>
-    <div class="card fmt"><div class="hd"><h3>Audio Spotify &amp; Deezer</h3><span class="b no">Option</span></div><dl>
-      <dt>Formats</dt><dd>Spot 15, 20 ou 30 s · visuel compagnon 640 × 640 px</dd>
+    <div class="card fmt"><div class="hd"><h3>Spotify</h3><span class="b no">Option</span></div><dl>
+      <dt>Formats</dt><dd>Spot audio 10 s · visuel compagnon 640 × 640 px</dd>
       <dt>KPIs</dt><dd class="kt"><span>Impressions</span><span>Reach</span><span>Écoutes 25 à 100 %</span><span>Taux de complétion</span></dd></dl></div>
   </div>
 </section>
@@ -783,7 +820,7 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
       <p>Dépenses par carte en habillement et en enseignes à petits prix, en profils agrégés. Sur myCANAL et la TV connectée.</p>
     </div>
   </div>
-  <p class="note">Sur les plateformes, chaque couche réduit le volume disponible. Nous vérifions l'inventaire avant chaque vague et ajustons les couches pour garder la puissance.</p>
+  <p class="note">Ciblage retenu sur Netflix, Disney+ et Prime Video : femmes 25 à 59 ans et foyers avec enfants, géoloc à 30 km des magasins. Sur les plateformes, chaque couche réduit le volume disponible. Nous vérifions l'inventaire avant chaque vague et ajustons les couches pour garder la puissance.</p>
 </section>
 
 <section class="block" id="environnements">
@@ -797,7 +834,7 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
     <div class="card env"><h3><i></i>Prime Video<small>Socle</small></h3><div class="chips2"><span>Séries</span><span>Films</span><span>Divertissement</span></div></div>
     <div class="card env"><h3><i style="background:var(--navy)"></i>Écrans<small>Socle</small></h3><div class="chips2"><span>Smart TV</span><span>Box opérateurs</span><span>Consoles</span><span>Clés HDMI</span></div></div>
     <div class="card env"><h3><i style="background:var(--ice)"></i>TV en replay<small>Option</small></h3><div class="chips2"><span>myCANAL</span></div></div>
-    <div class="card env"><h3><i style="background:var(--ice)"></i>Audio<small>Option</small></h3><div class="chips2"><span>Spotify</span><span>Deezer</span></div></div>
+    <div class="card env"><h3><i style="background:var(--ice)"></i>Audio<small>Option</small></h3><div class="chips2"><span>Spotify</span></div></div>
   </div>
 </section>
 
