@@ -456,6 +456,36 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
 .mb-stack{max-width:90px}
 .contacts{grid-template-columns:repeat(4,1fr)}
 .lay.l1{width:70%}
+.dsrc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.ds{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.ds-top{padding:20px 84px 16px 22px;background:linear-gradient(160deg,var(--navy),var(--navy-3));color:var(--white);position:relative}
+.ds-top.t{background:linear-gradient(160deg,var(--terra),#ff7e5f)}
+.ds-top small{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--ice);margin-bottom:4px}
+.ds-top.t small{color:rgba(255,255,255,.9)}
+.ds-top h3{color:var(--white);font-size:20px}
+.ds-top .nb{position:absolute;right:20px;top:16px;font-family:var(--f-title);font-size:34px;font-weight:800;line-height:1}
+.ds-top .nb span{display:block;font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;text-align:right;opacity:.85}
+.ds-sig{font-size:13px;color:rgba(255,255,255,.82);margin-top:6px}
+.ds ul{list-style:none;padding:16px 22px;display:grid;gap:7px;flex:1}
+.ds li{font-size:13.5px;display:flex;gap:8px;align-items:flex-start;color:var(--ink)}
+.ds li::before{content:"●";color:var(--ice);font-size:9px;margin-top:5px}
+.ds li.k{font-weight:600;color:var(--navy)}
+.ds li.k::before{color:var(--terra)}
+.ds li.k em{font-style:normal;font-size:10.5px;font-weight:700;color:var(--terra);background:var(--terra-50);border-radius:999px;padding:1px 7px;margin-left:4px;white-space:nowrap}
+.ds-ft{border-top:1px solid var(--line);padding:12px 22px;font-size:12.5px;color:var(--muted)}
+.ds-ft b{color:var(--navy)}
+.dband{margin-top:18px;display:grid;grid-template-columns:repeat(4,1fr);border-radius:22px;overflow:hidden;background:linear-gradient(160deg,var(--navy),var(--navy-3))}
+.dband div{padding:22px 24px;color:var(--white);border-right:1px solid rgba(255,255,255,.12);min-width:0}
+.dband div:last-child{border-right:none}
+.dband small{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ice);font-weight:700;margin-bottom:4px}
+.dband b{display:block;font-family:var(--f-title);font-size:30px;font-weight:800;line-height:1.1}
+.dband b.t{color:#ff9d84}
+.dband span{font-size:13px;color:rgba(255,255,255,.78)}
+.mx td.c{text-align:center;font-size:16px;color:var(--terra)}
+.mx td.c.o{color:var(--line)}
+.mx th.c{text-align:center}
+@media (max-width:1020px){.dsrc{grid-template-columns:repeat(2,minmax(0,1fr))}.dband{grid-template-columns:repeat(2,1fr)}.dband div:nth-child(2){border-right:none}.dband div:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.12)}}
+@media (max-width:600px){.dsrc{grid-template-columns:1fr}.dband b{font-size:24px}}
 @media (max-width:1020px){.contacts{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:600px){
   .stage .phone{transform:rotateY(10deg) rotateZ(-4deg) scale(.7);transform-origin:bottom left}
@@ -473,15 +503,15 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
     </div>
     <div class="hero-grid">
       <div>
-        <div class="eyebrow">Branding &amp; considération · Amazon</div>
+        <div class="eyebrow">Branding &amp; considération · Data retail</div>
         <h1 style="color:var(--white)">Qista</h1>
-        <div class="sub">Proposition pour <b>Qista</b></div>
-        <p class="lead">Deux mois sur Amazon et Prime Video pour installer la borne anti-moustique Qista avant la saison.</p>
+        <div class="sub">Proposition pour <b>La Haute Société</b></div>
+        <p class="lead">24 segments d'achat réels, 4 sources de data, Amazon et Prime Video : Qista parle aux foyers qui ont déjà un problème de moustiques.</p>
         <div class="pills">
           <div class="pill"><small>Période</small><strong>Déc. 2026 à févr. 2027</strong></div>
           <div class="pill"><small>Budget</small><strong class="num">40 000 € HT</strong></div>
-          <div class="pill"><small>Marché</small><strong>France entière</strong></div>
-          <div class="pill hl"><small>Leviers</small><strong>Display + Prime Video</strong></div>
+          <div class="pill"><small>Leviers</small><strong>Display + Prime Video</strong></div>
+          <div class="pill hl"><small>Data</small><strong>4 sources · 24 segments</strong></div>
         </div>
       </div>
       <div class="stage" aria-label="Le site Qista sur ordinateur et une publicité display Qista sur mobile">
@@ -545,7 +575,7 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
     <div class="kpi star"><small>Impressions prévues</small><div class="v num">6,4 M</div><div class="d">dont <em>400 000 sur Prime Video</em></div></div>
     <div class="kpi"><small>CTR de référence</small><div class="v num">0,8 à 1,1 %</div><div class="d">sur le display</div></div>
     <div class="kpi"><small>Clics estimés</small><div class="v num">48 à 66 k</div><div class="d">prévision display</div></div>
-    <div class="kpi"><small>Géoloc</small><div class="v">France</div><div class="d">entière</div></div>
+    <div class="kpi"><small>Segments data</small><div class="v num">24</div><div class="d">dans <em>4 sources réelles</em></div></div>
   </div>
   <div class="verdict">
     <div class="vcard t"><div class="ic">●</div><div><h4>Faire connaître Qista</h4><p>Un spot Prime Video, vu en famille.</p></div></div>
@@ -557,6 +587,13 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
     <div class="asset"><small>Preuve sociale</small><b class="num">14 000</b><span>pièges actifs dans 39 territoires</span></div>
     <div class="asset"><small>Promesse</small><b class="num">0 % toxicité</b><span>CO₂ recyclé et leurre olfactif, sans insecticide</span></div>
     <div class="asset"><small>Origine</small><b>Made in France</b><span>borne conçue et fabriquée en France</span></div>
+  </div>
+  <h3 class="sub-t">La data au cœur du dispositif</h3>
+  <div class="dband" style="margin-top:0">
+    <div><small>Amazon</small><b class="num">3</b><span>segments shopping, dont 2 anti-moustiques</span></div>
+    <div><small>Mastercard</small><b class="num">6</b><span>segments de dépenses réelles par carte</span></div>
+    <div><small>Cdiscount</small><b class="num">7</b><span>segments d'achat et de navigation</span></div>
+    <div><small>ManoMano</small><b class="num">8</b><span>segments jardin, extérieur et anti-insectes</span></div>
   </div>
   <div class="card" style="margin-top:18px">
     <h3 style="font-size:18px;margin-bottom:16px">Répartition du budget</h3>
@@ -622,9 +659,9 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
   <h3 class="sub-t">Les nouveautés de cette proposition</h3>
   <div class="news">
     <div class="nw"><span class="tg">Vidéo</span><h4>Prime Video</h4><p>Qista sur le grand écran.</p></div>
-    <div class="nw"><span class="tg">Audiences</span><h4>Signaux d'achat Amazon</h4><p>Pièges, lampes, moustiquaires.</p></div>
-    <div class="nw"><span class="tg">Data</span><h4>Data retail</h4><p>Acheteurs Cdiscount et ManoMano.</p></div>
-    <div class="nw"><span class="tg">Data</span><h4>Data Mastercard</h4><p>Dépenses réelles jardin et maison.</p></div>
+    <div class="nw"><span class="tg">Audiences</span><h4>Signaux d'achat Amazon</h4><p>3 segments, dont 2 anti-moustiques.</p></div>
+    <div class="nw"><span class="tg">Data</span><h4>Data retail</h4><p>15 segments Cdiscount et ManoMano.</p></div>
+    <div class="nw"><span class="tg">Data</span><h4>Data Mastercard</h4><p>6 segments de dépenses réelles.</p></div>
     <div class="nw"><span class="tg">Mesure</span><h4>Visites suivies</h4><p>Tag sur qista.com, UTM par levier.</p></div>
     <div class="nw"><span class="tg t">Option</span><h4>Boutique Amazon</h4><p>Une vitrine de marque Qista.</p></div>
   </div>
@@ -759,20 +796,85 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
 
 <section class="block" id="data">
   <div class="sec-head">
-    <div><div class="kicker"><span class="n">07</span>Stratégie data</div><h2>Trois couches qui s'affinent</h2></div>
-    <p>De l'extérieur de la maison à l'intention d'achat.</p>
+    <div><div class="kicker"><span class="n">07</span>Stratégie data</div><h2>24 segments, tous fondés sur des achats réels</h2></div>
+    <p>Quatre sources qui se complètent. Aucune audience déclarative.</p>
   </div>
+  <div class="dband" style="margin-top:0;margin-bottom:18px">
+    <div><small>Sources</small><b class="num">4</b><span>Amazon, Mastercard, Cdiscount, ManoMano</span></div>
+    <div><small>Segments</small><b class="num">24</b><span>activables dès le lancement</span></div>
+    <div><small>Intention anti-moustique</small><b class="num t">4</b><span>segments prioritaires dans les enchères</span></div>
+    <div><small>Fenêtre d'achat</small><b class="num">30 j à 12 mois</b><span>du panier récent aux dépenses annuelles</span></div>
+  </div>
+  <div class="dsrc">
+    <div class="ds"><div class="ds-top t"><small>Signal shopping</small><h3>Amazon</h3><div class="nb num">3<span>segments</span></div><p class="ds-sig">Consultations et achats sur Amazon</p></div>
+      <ul>
+        <li class="k">Pièges et bornes d'extérieur, recharges<em>Intention</em></li>
+        <li class="k">Raquettes, lampes, moustiquaires<em>Intention</em></li>
+        <li>Jardin, terrasse et piscine, en segment séparé</li>
+      </ul>
+      <div class="ds-ft">Activé sur <b>Display Amazon DSP</b> et <b>Prime Video</b></div></div>
+    <div class="ds"><div class="ds-top"><small>Dépenses par carte</small><h3>Mastercard</h3><div class="nb num">6<span>segments</span></div><p class="ds-sig">Transactions réelles sur 12 mois, agrégées</p></div>
+      <ul>
+        <li>Plus de 500 € en jardin et extérieur</li>
+        <li>Plus de 300 € en matériel de jardin</li>
+        <li>Plus de 1 000 € en équipement de la maison</li>
+        <li>Mobilier extérieur et terrasse</li>
+        <li>Piscine, spa et loisirs extérieurs</li>
+        <li>Habitués des enseignes jardin et bricolage</li>
+      </ul>
+      <div class="ds-ft">Activé sur <b>Display data retail</b></div></div>
+    <div class="ds"><div class="ds-top"><small>Achats e-commerce</small><h3>Cdiscount</h3><div class="nb num">7<span>segments</span></div><p class="ds-sig">Acheteurs et visiteurs des univers maison</p></div>
+      <ul>
+        <li class="k">Dispositifs anti-moustiques<em>Intention</em></li>
+        <li>Matériel de jardinage</li>
+        <li>Mobilier de jardin</li>
+        <li>Équipements de terrasse</li>
+        <li>Entretien extérieur</li>
+        <li>Piscine et spa</li>
+        <li>Visiteurs jardin et terrasse sans achat</li>
+      </ul>
+      <div class="ds-ft">Activé sur <b>Display data retail</b></div></div>
+    <div class="ds"><div class="ds-top"><small>Achats bricolage &amp; jardin</small><h3>ManoMano</h3><div class="nb num">8<span>segments</span></div><p class="ds-sig">Acheteurs, paniers et navigation récente</p></div>
+      <ul>
+        <li class="k">Moustiquaires et anti-insectes<em>Intention</em></li>
+        <li>Tondeuses et taille-haies</li>
+        <li>Arrosage et récupération d'eau</li>
+        <li>Pergolas, tonnelles, salons</li>
+        <li>Piscine et spa</li>
+        <li>Éclairage extérieur</li>
+        <li>Visiteurs jardin sur 30 à 90 jours</li>
+        <li>Paniers jardin et terrasse</li>
+      </ul>
+      <div class="ds-ft">Activé sur <b>Display data retail</b></div></div>
+  </div>
+
+  <h3 class="sub-t">Trois couches qui s'affinent</h3>
   <div class="pyr">
     <div class="card layers">
-      <div class="lay l1"><span class="ix">Niveau 3</span><b>Intention anti-moustique</b><span>Amazon : pièges et bornes d'extérieur, recharges · raquettes, lampes, moustiquaires · Cdiscount et ManoMano : acheteurs de dispositifs anti-insectes</span></div>
-      <div class="lay l2"><span class="ix">Niveau 2</span><b>Comportements d'achat jardin &amp; maison</b><span>Mastercard : plus de 500 € en jardin, plus de 300 € en matériel, plus de 1 000 € en maison · Cdiscount et ManoMano : jardin, terrasse, piscine, éclairage extérieur · Amazon : jardin, terrasse et piscine, en segment séparé</span></div>
-      <div class="lay l3"><span class="ix">Niveau 1</span><b>Socio-démo &amp; géoloc</b><span>France entière · foyers propriétaires d'un jardin ou d'une terrasse</span></div>
+      <div class="lay l1"><span class="ix">Niveau 3 · priorité</span><b>Intention anti-moustique</b><span>4 segments : Amazon pièges et bornes, Amazon raquettes et moustiquaires, Cdiscount anti-moustiques, ManoMano anti-insectes</span></div>
+      <div class="lay l2"><span class="ix">Niveau 2</span><b>Achats jardin, terrasse &amp; piscine</b><span>19 segments : dépenses Mastercard, acheteurs et visiteurs Cdiscount et ManoMano</span></div>
+      <div class="lay l3"><span class="ix">Niveau 1</span><b>Foyers avec extérieur</b><span>Segment Amazon jardin, terrasse et piscine, piloté à part · France entière</span></div>
     </div>
     <div class="mccap">
-      <span class="opt" style="align-self:flex-start">Incluse</span>
-      <h4>Data Mastercard</h4>
-      <p>Dépenses réelles par carte, en profils agrégés. Activée sur le display data retail, CPM 5 € inclus.</p>
+      <span class="opt" style="align-self:flex-start">Inclus</span>
+      <h4>Data incluse dans le CPM</h4>
+      <p>Les 24 segments sont compris dans le CPM de 5 € du display. Profils agrégés, aucune donnée personnelle.</p>
+      <p><b style="color:var(--navy)">Pilotage :</b> chaque segment est suivi à part, le budget va vers ceux qui font revenir sur qista.com.</p>
     </div>
+  </div>
+
+  <h3 class="sub-t">Quelle data sur quel levier</h3>
+  <div class="card">
+    <div class="tbl-scroll"><table class="tbl num mx">
+      <thead><tr><th>Groupe de segments</th><th class="c">Segments</th><th class="c">Display Amazon DSP</th><th class="c">Display data retail</th><th class="c">Prime Video</th></tr></thead>
+      <tbody>
+        <tr><td>Anti-moustique Amazon</td><td class="c" style="color:var(--navy)">2</td><td class="c">●</td><td class="c o">●</td><td class="c">●</td></tr>
+        <tr><td>Anti-moustique Cdiscount et ManoMano</td><td class="c" style="color:var(--navy)">2</td><td class="c o">●</td><td class="c">●</td><td class="c o">●</td></tr>
+        <tr><td>Dépenses Mastercard</td><td class="c" style="color:var(--navy)">6</td><td class="c o">●</td><td class="c">●</td><td class="c o">●</td></tr>
+        <tr><td>Jardin et maison Cdiscount et ManoMano</td><td class="c" style="color:var(--navy)">13</td><td class="c o">●</td><td class="c">●</td><td class="c o">●</td></tr>
+        <tr><td>Jardin, terrasse et piscine Amazon</td><td class="c" style="color:var(--navy)">1</td><td class="c">●</td><td class="c o">●</td><td class="c">●</td></tr>
+      </tbody>
+    </table></div>
   </div>
 </section>
 
