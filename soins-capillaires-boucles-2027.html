@@ -409,6 +409,14 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
 .mini.shelf i{height:46px;border-radius:5px 5px 2px 2px;background:var(--ice-100)}
 .mini.shelf i.h{height:56px;background:linear-gradient(#c98a5a,#7a3f2b)}
 .mb:empty{border:0}
+.kpis.k4 .kpi{border-bottom:none}
+.map-card{margin-top:18px;display:grid;gap:16px}
+.map-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.map-btn{background:var(--navy);color:var(--white);text-decoration:none;font-weight:600;font-size:14px;padding:10px 18px;border-radius:999px;white-space:nowrap}
+.map-btn:hover,.map-btn:focus-visible{background:var(--terra);outline:none}
+.map-frame{border-radius:14px;overflow:hidden;border:1px solid var(--line);aspect-ratio:16/8;min-height:360px;background:var(--ice-50)}
+.map-frame iframe{width:100%;height:100%;border:0;display:block}
+.env-n{font-size:13.5px;margin:-6px 0 12px}
 @media (max-width:1020px){
   .hero-grid{grid-template-columns:1fr;padding-bottom:40px}
   .stage{height:400px;max-width:620px;width:100%;margin:0 auto}
@@ -428,6 +436,9 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
   .kpi:nth-child(2n){border-right:none}
   .kpi:nth-child(n+5){border-bottom:1px solid var(--line)}
   .kpi:nth-child(n+7){border-bottom:none}
+  .kpis.k4 .kpi:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .kpis.k4 .kpi:nth-child(n+3){border-bottom:none}
+  .map-frame{aspect-ratio:4/5}
   .verdict,.bricks,.cond,.band,.pyr{grid-template-columns:1fr}
   .layers .lay{width:100%!important}
 }
@@ -527,6 +538,7 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
     <a href="#contexte">Contexte</a>
     <a href="#dispositif">Dispositif</a>
     <a href="#planning">Planning</a>
+    <a href="#dooh">DOOH</a>
     <a href="#budgets">Budgets</a>
     <a href="#formats">Formats &amp; KPIs</a>
     <a href="#audiences">Audiences</a>
@@ -661,9 +673,72 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
   </div>
 </section>
 
+<section class="block" id="dooh">
+  <div class="sec-head">
+    <div><div class="kicker"><span class="n">04</span>DOOH</div><h2>3 820 écrans au plus près du rayon</h2></div>
+    <p>Centres commerciaux et magasins des 15 plus grandes villes.</p>
+  </div>
+  <div class="kpis k4">
+    <div class="kpi star"><small>Écrans disponibles</small><div class="v num">3 820</div><div class="d">centres commerciaux et magasins</div></div>
+    <div class="kpi"><small>Adresses</small><div class="v num">1 626</div><div class="d">galeries, magasins de proximité</div></div>
+    <div class="kpi"><small>Villes</small><div class="v num">15</div><div class="d">les plus grandes de France</div></div>
+    <div class="kpi star"><small>Contacts prévus</small><div class="v num">1,4 M</div><div class="d">par vague de 7 jours</div></div>
+  </div>
+
+  <div class="card map-card">
+    <div class="map-head">
+      <div><h3 style="font-size:18px">La carte des lieux</h3><p class="muted" style="font-size:14px">Chaque adresse de l'inventaire, ville par ville.</p></div>
+      <a class="map-btn" href="https://www.google.com/maps/d/viewer?mid=1G3W78pUUin0bC8sCOOY7vPU6iKAJlGg" target="_blank" rel="noopener">Ouvrir la carte ↗</a>
+    </div>
+    <div class="map-frame"><iframe src="https://www.google.com/maps/d/embed?mid=1G3W78pUUin0bC8sCOOY7vPU6iKAJlGg" title="Carte des écrans DOOH proposés" loading="lazy" allowfullscreen></iframe></div>
+  </div>
+
+  <div class="card" style="margin-top:18px">
+    <h3 style="font-size:18px;margin-bottom:14px">Les écrans ville par ville</h3>
+    <div class="tbl-scroll"><table class="tbl num">
+      <thead><tr><th>Ville</th><th>Centres commerciaux</th><th>Magasins</th><th>Total socle</th><th>Salles de sport · option</th></tr></thead>
+      <tbody>
+        <tr><td>Paris</td><td>467</td><td>1 048</td><td><b>1 515</b></td><td>293</td></tr>
+        <tr><td>Marseille</td><td>157</td><td>196</td><td><b>353</b></td><td>86</td></tr>
+        <tr><td>Lyon</td><td>119</td><td>189</td><td><b>308</b></td><td>50</td></tr>
+        <tr><td>Nice</td><td>98</td><td>161</td><td><b>259</b></td><td>55</td></tr>
+        <tr><td>Bordeaux</td><td>56</td><td>149</td><td><b>205</b></td><td>34</td></tr>
+        <tr><td>Toulouse</td><td>44</td><td>151</td><td><b>195</b></td><td>44</td></tr>
+        <tr><td>Nantes</td><td>51</td><td>129</td><td><b>180</b></td><td>26</td></tr>
+        <tr><td>Strasbourg</td><td>50</td><td>84</td><td><b>134</b></td><td>14</td></tr>
+        <tr><td>Le Havre</td><td>37</td><td>87</td><td><b>124</b></td><td>9</td></tr>
+        <tr><td>Montpellier</td><td>39</td><td>83</td><td><b>122</b></td><td>22</td></tr>
+        <tr><td>Rennes</td><td>39</td><td>79</td><td><b>118</b></td><td>21</td></tr>
+        <tr><td>Lille</td><td>53</td><td>59</td><td><b>112</b></td><td>24</td></tr>
+        <tr><td>Reims</td><td>14</td><td>66</td><td><b>80</b></td><td>20</td></tr>
+        <tr><td>Saint-Étienne</td><td>23</td><td>46</td><td><b>69</b></td><td>20</td></tr>
+        <tr><td>Toulon</td><td>0</td><td>46</td><td><b>46</b></td><td>2</td></tr>
+        <tr class="tot"><td>Total</td><td>1 247</td><td>2 573</td><td>3 820</td><td>720</td></tr>
+      </tbody>
+    </table></div>
+    <p class="note">Écrans disponibles à l'extraction du 7 décembre 2026, sous réserve de disponibilité aux dates retenues. Stations-service écartées.</p>
+  </div>
+
+  <div class="envs" style="margin-top:18px">
+    <div class="card env"><h3><i style="background:var(--navy)"></i>Centres commerciaux<small>Socle</small></h3><p class="muted env-n">1 247 écrans · 327 adresses</p><div class="chips2"><span>Cityz Media</span><span>JCDecaux</span><span>Fnac Darty</span><span>In-Store Media</span><span>IMedia Center</span><span>Valiuz</span></div></div>
+    <div class="card env"><h3><i style="background:var(--navy)"></i>Magasins<small>Socle</small></h3><p class="muted env-n">2 573 écrans · 1 307 adresses</p><div class="chips2"><span>Adgency</span><span>DOOHYouLike</span><span>IMedia Center</span><span>Valiuz</span></div></div>
+    <div class="card env"><h3><i style="background:var(--ice)"></i>Salles de sport<small>Option</small></h3><p class="muted env-n">720 écrans · 313 adresses</p><div class="chips2"><span>Basic-Fit</span><span>DOOHYouLike</span><span>Fitness Park</span><span>Framen</span></div></div>
+  </div>
+
+  <div class="card" style="margin-top:18px">
+    <h3 style="font-size:18px;margin-bottom:14px">Le DOOH en smart planning</h3>
+    <div class="cond">
+      <div class="kp"><div class="g">◐</div><div><h4>Les bons créneaux</h4><p>Mercredi et samedi en journée complète. Les autres jours, de 18 h à 20 h.</p></div></div>
+      <div class="kp"><div class="g">⌂</div><div><h4>Les bons lieux</h4><p>Galeries de centres commerciaux et magasins, au plus près des rayons.</p></div></div>
+      <div class="kp"><div class="g">●</div><div><h4>La bonne couverture</h4><p>1,4 million de contacts prévus par vague, dans les 15 plus grandes villes.</p></div></div>
+      <div class="kp"><div class="g">■</div><div><h4>La carte des lieux</h4><p>Chaque adresse retenue, sur la carte ci-dessus.</p></div></div>
+    </div>
+  </div>
+</section>
+
 <section class="block" id="budgets">
   <div class="sec-head">
-    <div><div class="kicker"><span class="n">04</span>Budgets</div><h2>202 500 €, deux répartitions</h2></div>
+    <div><div class="kicker"><span class="n">05</span>Budgets</div><h2>202 500 €, deux répartitions</h2></div>
     <p>Même enveloppe, même calendrier : seul l'équilibre entre leviers change.</p>
   </div>
   <div class="tabs" role="tablist" aria-label="Scénarios budgétaires">
@@ -710,15 +785,6 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
   </div>
   <p class="note">Budgets HT, hors création. Les volumes sont des prévisions de diffusion. CPM Netflix data incluse.</p>
 
-  <div class="card" style="margin-top:18px">
-    <h3 style="font-size:18px;margin-bottom:14px">Le DOOH en smart planning</h3>
-    <div class="cond">
-      <div class="kp"><div class="g">◐</div><div><h4>Les bons créneaux</h4><p>Mercredi et samedi en journée complète. Les autres jours, de 18 h à 20 h.</p></div></div>
-      <div class="kp"><div class="g">⌂</div><div><h4>Les bons lieux</h4><p>15 principaux centres commerciaux, galeries, allées centrales d'hypermarchés et de supermarchés.</p></div></div>
-      <div class="kp"><div class="g">●</div><div><h4>La bonne couverture</h4><p>1,4 million de contacts prévus par vague, dans les 15 plus grandes villes.</p></div></div>
-      <div class="kp"><div class="g">■</div><div><h4>La liste des écrans</h4><p>Nombre d'écrans et lieux retenus, fournis avec le plan de diffusion.</p></div></div>
-    </div>
-  </div>
 
   <div class="mc">
     <div class="mc-top">
@@ -738,7 +804,7 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
 
 <section class="block" id="formats">
   <div class="sec-head">
-    <div><div class="kicker"><span class="n">05</span>Formats &amp; KPIs</div><h2>Ce qu'il nous faut, ce que vous suivrez</h2></div>
+    <div><div class="kicker"><span class="n">06</span>Formats &amp; KPIs</div><h2>Ce qu'il nous faut, ce que vous suivrez</h2></div>
     <p>Un spot de 15 secondes, décliné en 16:9, 9:16 et 4:5.</p>
   </div>
   <div class="fmt-grid">
@@ -775,7 +841,7 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
 
 <section class="block" id="audiences">
   <div class="sec-head">
-    <div><div class="kicker"><span class="n">06</span>Audiences</div><h2>Cinq profils de boucles</h2></div>
+    <div><div class="kicker"><span class="n">07</span>Audiences</div><h2>Cinq profils de boucles</h2></div>
     <p>Femmes de 13 à 45 ans, urbaines, cheveux texturés.</p>
   </div>
   <div class="pers">
@@ -790,7 +856,7 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
 
 <section class="block" id="data">
   <div class="sec-head">
-    <div><div class="kicker"><span class="n">07</span>Stratégie data</div><h2>Trois couches qui s'affinent</h2></div>
+    <div><div class="kicker"><span class="n">08</span>Stratégie data</div><h2>Trois couches qui s'affinent</h2></div>
     <p>La data sur les 18 à 40 ans, l'âge et le lieu pour les mineures.</p>
   </div>
   <div class="pyr">
@@ -809,7 +875,7 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
 
 <section class="block" id="environnements">
   <div class="sec-head">
-    <div><div class="kicker"><span class="n">08</span>Environnements</div><h2>Des supports premium, brand safe</h2></div>
+    <div><div class="kicker"><span class="n">09</span>Environnements</div><h2>Des supports premium, brand safe</h2></div>
     <p>Du grand écran au rayon.</p>
   </div>
   <div class="envs">
@@ -824,7 +890,7 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
 
 <section class="block" id="rgpd">
   <div class="sec-head">
-    <div><div class="kicker"><span class="n">09</span>RGPD &amp; brand safety</div><h2>Une diffusion maîtrisée</h2></div>
+    <div><div class="kicker"><span class="n">10</span>RGPD &amp; brand safety</div><h2>Une diffusion maîtrisée</h2></div>
   </div>
   <div class="eng">
     <div class="card"><div class="ic">●</div><h4>Mineures protégées</h4><p>Aucun ciblage data sous 18 ans.</p></div>
@@ -836,7 +902,7 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
 
 <section class="block" id="etapes">
   <div class="concl">
-    <div class="kicker"><span class="n">10</span>Prochaines étapes</div>
+    <div class="kicker"><span class="n">11</span>Prochaines étapes</div>
     <h2>Pourquoi ce dispositif, et comment démarrer</h2>
     <div class="cols">
       <div class="ccol"><div class="g">●</div><h4>Le grand écran pour installer</h4><p><b>Netflix et M6+</b> sur les deux temps forts.</p></div>
