@@ -641,7 +641,22 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
     <div class="mo tf"><small>Dijon</small><b>10 km</b><span class="tfl">Ouverture mars</span></div>
     <div class="mo tf"><small>Marseille 6e</small><b>5 km</b><span class="tfl">Ouverture mars</span></div>
   </div>
-  <p class="note">5 km en grande ville, 10 km en ville moyenne, 15 km en ville plus petite. Lyon et Villeurbanne, proches, partagent une zone sans doublon.</p>
+  <p class="note">5 km en grande ville, 10 km en ville moyenne, 15 km en ville plus petite. Lyon et Villeurbanne, comme Rouen et Isneauville, proches, partagent une zone sans doublon.</p>
+
+  <h3 class="sub-t">Pression par institut : deux exemples <span class="muted" style="font-family:var(--f-text);font-size:13px;font-weight:500">· estimations par vague, à confirmer par le forecast d'audience avant lancement</span></h3>
+  <div class="card">
+    <div class="tbl-scroll"><table class="tbl num">
+      <thead><tr><th>Par vague</th><th>Femmes 25 à 55 ans dans la zone</th><th>Impressions</th><th>Impressions par femme</th><th>Femmes touchées</th><th>Répétition moyenne</th></tr></thead>
+      <tbody>
+        <tr><td>Rouen · 5 km · 2 leviers</td><td>~54 000</td><td>78 125</td><td>1,4</td><td>~23 000 · 42 %</td><td>3,4</td></tr>
+        <tr><td>Rouen · 5 km · 1 levier, 3 vagues</td><td>~54 000</td><td>52 083</td><td>1,0</td><td>~17 400 · 32 %</td><td>3,0</td></tr>
+        <tr><td>Dieppe · 15 km · 2 leviers</td><td>~11 300</td><td>78 125</td><td>6,9</td><td>~9 000 · 80 %</td><td>8,7</td></tr>
+        <tr><td>Dieppe · 15 km · 1 levier, 3 vagues</td><td>~11 300</td><td>52 083</td><td>4,6</td><td>~9 000 · 80 %</td><td>5,8</td></tr>
+      </tbody>
+    </table></div>
+    <p class="note">Hypothèses : population Insee des communes du rayon, à plus ou moins 20 % ; 19 % de femmes de 25 à 55 ans ; 3 expositions par levier et par vague ; 80 % des femmes joignables au maximum.</p>
+    <p class="note">Repère de pilotage : une zone pèse quand la moitié des femmes voit la campagne 3 fois, soit environ 1,5 impression par femme et par vague.</p>
+  </div>
 </section>
 
 <section class="block" id="planning">
@@ -678,6 +693,7 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
   <div class="tabs" role="tablist" aria-label="Scénarios budgétaires">
     <button role="tab" id="t1" aria-controls="p1" aria-selected="true">YouTube + Drive-to-Store · recommandé</button>
     <button role="tab" id="t2" aria-controls="p2" aria-selected="false">Comparatif des leviers</button>
+    <button role="tab" id="t3" aria-controls="p3" aria-selected="false">1 levier · 3 vagues</button>
   </div>
 
   <div role="tabpanel" id="p1" aria-labelledby="t1">
@@ -710,6 +726,20 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
       </table></div>
     </div>
     <p class="note">La cTV porte bien la notoriété, mais à 30 € elle laisse environ 26 000 impressions par institut et par vague : trop peu pour peser localement.</p>
+    <p class="note">SMS RCS : déjà proposé par Wellpack, votre prestataire habituel. Nous conseillons de l'activer en direct avec lui, sans frais supplémentaires.</p>
+  </div>
+  <div role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+    <div class="sc-head"><h3>Un seul levier, trois vagues</h3><p>8 333 € HT par vague, mêmes instituts, rayons et cible.</p></div>
+    <div class="card">
+      <div class="tbl-scroll"><table class="tbl num">
+        <thead><tr><th>Levier seul</th><th>Budget par vague</th><th>CPM</th><th>Impressions par vague</th><th>Par institut et par vague</th><th>Total 3 vagues</th></tr></thead>
+        <tbody>
+          <tr><td>YouTube</td><td>8 333 €</td><td>10 €</td><td>833 333</td><td>521 € · 52 083 imp.</td><td>2 500 000</td></tr>
+          <tr><td>Display Drive-to-Store</td><td>8 333 €</td><td>10 €</td><td>833 333</td><td>521 € · 52 083 imp.</td><td>2 500 000</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+    <p class="note">Même volume total que la recommandation, mais un tiers de pression en moins à chaque vague, et un seul des deux objectifs couvert.</p>
   </div>
   <p class="note">Budgets HT, hors création. CPM tout compris : achat média, data de ciblage, frais techniques, pilotage et reporting. Les volumes sont des prévisions de diffusion.</p>
 </section>
