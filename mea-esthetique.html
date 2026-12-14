@@ -443,6 +443,26 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
 .mini.feed i.v{background:linear-gradient(160deg,#c48a78,#7d4a42)}
 .contacts{grid-template-columns:repeat(4,1fr)}
 .fmt-grid.two{grid-template-columns:1fr 1fr}
+.exs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;align-items:end}
+.ex{margin:0;display:flex;flex-direction:column;align-items:center;gap:12px}
+.ex figcaption{font-size:13px;color:var(--muted);text-align:center}.ex figcaption b{display:block;color:var(--ink);font-family:var(--f-title);font-size:14.5px}
+.dev{background:var(--navy);border-radius:22px;padding:10px;box-shadow:var(--shadow);position:relative}
+.dev.ph{width:150px}.dev.ph.tall .vid{aspect-ratio:9/16}
+.dev.ph i{display:block;height:8px;border-radius:4px;background:#ffffff22;margin-top:7px}.dev.ph i+i{width:70%}
+.dev.tv{width:100%;max-width:240px;border-radius:10px;padding:7px}.foot{width:60px;height:8px;background:var(--navy);border-radius:0 0 6px 6px;margin-top:-8px}
+.vid{position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:linear-gradient(160deg,#c48a78,#7d4a42);color:#fff;display:flex;align-items:flex-end;padding:10px;font-family:var(--f-title)}
+.vid b{font-size:13px;line-height:1.2;max-width:58%}
+.adt{position:absolute;top:7px;left:8px;font:600 10px var(--f-text);background:#0008;padding:2px 6px;border-radius:4px}
+.skip{position:absolute;right:0;bottom:10px;font:600 10px var(--f-text);background:#000a;padding:4px 7px;border-radius:4px 0 0 4px}
+.btn{position:absolute;left:10px;right:10px;bottom:10px;text-align:center;background:var(--terra);border-radius:6px;font:700 11px var(--f-text);padding:6px}
+.v916{align-items:center;justify-content:center;text-align:center}.v916 b{max-width:none;margin-bottom:30px}
+.cta{margin-top:8px;background:var(--terra);color:#fff;border-radius:8px;font:700 10.5px var(--f-text);padding:7px;text-align:center}
+.paused{filter:none}.paused::before{content:"";position:absolute;inset:0;background:#0006}
+.ps{position:absolute;left:12px;bottom:10px;font-size:13px;z-index:1}
+.pad{position:absolute;right:7px;top:7px;bottom:7px;width:42%;background:#fff;color:var(--ink);border-radius:6px;padding:6px;display:flex;flex-direction:column;justify-content:flex-end;z-index:1}
+.pad .adt{position:static;align-self:flex-start;background:var(--bg);color:var(--muted);margin-bottom:auto}.pad b{font-size:11px;max-width:none}.pad small{font:500 9.5px var(--f-text);color:var(--muted)}
+@media (max-width:700px){.exs{grid-template-columns:1fr 1fr}.dev.ph{width:130px}}
+
 @media (max-width:700px){
   .stage.solo .phone{right:18%;transform:rotateY(-10deg) rotateZ(4deg) scale(.8);transform-origin:bottom center}
   .stage.solo .chip.c2{left:0;right:auto;bottom:60px}
@@ -648,13 +668,13 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
     <div class="tbl-scroll"><table class="tbl num">
       <thead><tr><th>Par vague</th><th>Femmes 25 à 55 ans dans la zone</th><th>Impressions</th><th>Impressions par femme</th><th>Femmes touchées</th><th>Répétition moyenne</th></tr></thead>
       <tbody>
-        <tr><td>Rouen · 5 km · 2 leviers</td><td>~54 000</td><td>78 125</td><td>1,4</td><td>~23 000 · 42 %</td><td>3,4</td></tr>
-        <tr><td>Rouen · 5 km · 1 levier, 3 vagues</td><td>~54 000</td><td>52 083</td><td>1,0</td><td>~17 400 · 32 %</td><td>3,0</td></tr>
-        <tr><td>Dieppe · 15 km · 2 leviers</td><td>~11 300</td><td>78 125</td><td>6,9</td><td>~9 000 · 80 %</td><td>8,7</td></tr>
-        <tr><td>Dieppe · 15 km · 1 levier, 3 vagues</td><td>~11 300</td><td>52 083</td><td>4,6</td><td>~9 000 · 80 %</td><td>5,8</td></tr>
+        <tr><td>Rouen · 5 km · 2 leviers</td><td>~48 000</td><td>78 125</td><td>1,6</td><td>~26 000 · 54 %</td><td>3,0</td></tr>
+        <tr><td>Rouen · 5 km · 1 levier, 3 vagues</td><td>~48 000</td><td>52 083</td><td>1,1</td><td>~17 400 · 36 %</td><td>3,0</td></tr>
+        <tr><td>Dieppe · 15 km · 2 leviers</td><td>~13 600</td><td>78 125</td><td>5,7</td><td>~10 900 · 80 %</td><td>7,2</td></tr>
+        <tr><td>Dieppe · 15 km · 1 levier, 3 vagues</td><td>~13 600</td><td>52 083</td><td>3,8</td><td>~10 900 · 80 %</td><td>4,8</td></tr>
       </tbody>
     </table></div>
-    <p class="note">Hypothèses : population Insee des communes du rayon, à plus ou moins 20 % ; 19 % de femmes de 25 à 55 ans ; 3 expositions par levier et par vague ; 80 % des femmes joignables au maximum.</p>
+    <p class="note">Hypothèses : population Insee des communes, au prorata de leur surface dans le rayon, à plus ou moins 20 % ; 19 % de femmes de 25 à 55 ans ; 3 expositions par levier et par vague ; 80 % des femmes joignables au maximum.</p>
     <p class="note">Repère de pilotage : une zone pèse quand la moitié des femmes voit la campagne 3 fois, soit environ 1,5 impression par femme et par vague.</p>
   </div>
 </section>
@@ -694,6 +714,7 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
     <button role="tab" id="t1" aria-controls="p1" aria-selected="true">YouTube + Drive-to-Store · recommandé</button>
     <button role="tab" id="t2" aria-controls="p2" aria-selected="false">Comparatif des leviers</button>
     <button role="tab" id="t3" aria-controls="p3" aria-selected="false">1 levier · 3 vagues</button>
+    <button role="tab" id="t4" aria-controls="p4" aria-selected="false">YouTube seul · réparti par zone</button>
   </div>
 
   <div role="tabpanel" id="p1" aria-labelledby="t1">
@@ -741,6 +762,33 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
     </div>
     <p class="note">Même volume total que la recommandation, mais un tiers de pression en moins à chaque vague, et un seul des deux objectifs couvert.</p>
   </div>
+  <div role="tabpanel" id="p4" aria-labelledby="t4" hidden>
+    <div class="sc-head"><h3>YouTube seul, budget réparti par zone</h3><p>Par vague : 3 semaines, 12 500 € HT, CPM 10 €.</p></div>
+    <div class="card">
+      <div class="tbl-scroll"><table class="tbl num">
+        <thead><tr><th>Zone</th><th>Femmes 25-55</th><th>Budget</th><th>Impressions</th><th>Imp. par femme</th><th>Touchées</th><th>Répét.</th></tr></thead>
+        <tbody>
+<tr><td class="l">Rouen et Isneauville · 2 instituts</td><td>~62 000</td><td>1 170 €</td><td>117 000</td><td>1,9</td><td>~39 000 · 63 %</td><td>3,0</td></tr>
+<tr><td class="l">Évreux</td><td>~16 600</td><td>310 €</td><td>31 000</td><td>1,9</td><td>~10 300 · 62 %</td><td>3,0</td></tr>
+<tr><td class="l">Amiens</td><td>~35 100</td><td>660 €</td><td>66 000</td><td>1,9</td><td>~22 000 · 63 %</td><td>3,0</td></tr>
+<tr><td class="l">Le Havre</td><td>~41 700</td><td>790 €</td><td>79 000</td><td>1,9</td><td>~26 300 · 63 %</td><td>3,0</td></tr>
+<tr><td class="l">Chartres</td><td>~20 800</td><td>390 €</td><td>39 000</td><td>1,9</td><td>~13 000 · 63 %</td><td>3,0</td></tr>
+<tr><td class="l">Dieppe</td><td>~13 600</td><td>300 €</td><td>30 000</td><td>2,2</td><td>~10 000 · 73 %</td><td>3,0</td></tr>
+<tr><td class="l">Montceau-les-Mines</td><td>~12 100</td><td>300 €</td><td>30 000</td><td>2,5</td><td>~9 700 · 80 %</td><td>3,1</td></tr>
+<tr><td class="l">Lyon et Villeurbanne · 2 instituts</td><td>~156 000</td><td>2 970 €</td><td>297 000</td><td>1,9</td><td>~99 000 · 63 %</td><td>3,0</td></tr>
+<tr><td class="l">Angers</td><td>~50 500</td><td>960 €</td><td>96 000</td><td>1,9</td><td>~32 000 · 63 %</td><td>3,0</td></tr>
+<tr><td class="l">Rennes</td><td>~71 100</td><td>1 340 €</td><td>134 000</td><td>1,9</td><td>~44 700 · 63 %</td><td>3,0</td></tr>
+<tr><td class="l">Anglet</td><td>~34 900</td><td>660 €</td><td>66 000</td><td>1,9</td><td>~22 000 · 63 %</td><td>3,0</td></tr>
+<tr><td class="l">Chalon-sur-Saône</td><td>~18 700</td><td>350 €</td><td>35 000</td><td>1,9</td><td>~11 700 · 62 %</td><td>3,0</td></tr>
+<tr><td class="l">Dijon</td><td>~51 400</td><td>970 €</td><td>97 000</td><td>1,9</td><td>~32 300 · 63 %</td><td>3,0</td></tr>
+<tr><td class="l">Marseille</td><td>~70 500</td><td>1 330 €</td><td>133 000</td><td>1,9</td><td>~44 300 · 63 %</td><td>3,0</td></tr>
+          <tr class="tot"><td>Total par vague</td><td>~655 000</td><td>12 500 €</td><td>1 250 000</td><td>1,9</td><td>~416 000</td><td>3,0</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+    <p class="note">Budget proportionnel au nombre de femmes de chaque zone, 300 € HT minimum par institut et par vague. Mêmes montants sur la vague 2 : 25 000 € HT et 2,5 M d'impressions au total.</p>
+    <p class="note">Chaque zone dépasse le repère de 1,5 impression par femme. Zones proches regroupées sans doublon. Estimations à confirmer par le forecast d'audience.</p>
+  </div>
   <p class="note">Budgets HT, hors création. CPM tout compris : achat média, data de ciblage, frais techniques, pilotage et reporting. Les volumes sont des prévisions de diffusion.</p>
 </section>
 
@@ -762,6 +810,14 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
     <div class="card fmt"><div class="hd"><h3>Ce que nous attendons</h3><span class="b no">Avant lancement</span></div><dl>
       <dt>Éléments</dt><dd>Spot et bannières de chaque temps fort, offre et conditions, adresses confirmées, URL de prise de rendez-vous par institut</dd>
       <dt>Délai</dt><dd>Éléments remis 3 jours ouvrés avant le lancement</dd></dl></div>
+  </div>
+
+  <h3 class="sub-t">Exemples de formats YouTube <span class="muted" style="font-family:var(--f-text);font-size:13px;font-weight:500">· maquettes de principe</span></h3>
+  <div class="exs">
+    <figure class="ex"><div class="dev ph"><div class="vid"><span class="adt">Annonce · 0:12</span><b>Méa</b><span class="skip">Ignorer ▸</span></div><div class="cta">Méa Rouen · Prendre rendez-vous</div><i></i><i></i></div><figcaption><b>InStream sur mobile</b>Le spot avant ou pendant une vidéo.</figcaption></figure>
+    <figure class="ex"><div class="dev ph tall"><div class="vid v916"><span class="adt">Sponsorisé</span><b>Laser, visage, détatouage</b><span class="btn">Réserver</span></div></div><figcaption><b>Shorts</b>Format vertical, plein écran.</figcaption></figure>
+    <figure class="ex"><div class="dev tv"><div class="vid"><span class="adt">Annonce</span><b>Méa, près de chez vous</b><span class="skip">Ignorer ▸</span></div></div><div class="foot"></div><figcaption><b>YouTube sur TV</b>Le grand écran du salon.</figcaption></figure>
+    <figure class="ex"><div class="dev tv"><div class="vid paused"><span class="ps">❚❚</span><div class="pad"><span class="adt">Annonce</span><b>Méa Esthétique</b><small>Offre du temps fort</small></div></div></div><div class="foot"></div><figcaption><b>Pause Ads</b>Une annonce quand la vidéo est en pause, sur TV.</figcaption></figure>
   </div>
 </section>
 
