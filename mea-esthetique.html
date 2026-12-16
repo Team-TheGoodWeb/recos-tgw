@@ -545,8 +545,8 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
     <div class="kpi star"><small>Budget</small><div class="v num">25 000 €</div><div class="d">HT pour les 2 vagues</div></div>
     <div class="kpi"><small>Par vague</small><div class="v num">12 500 €</div><div class="d">HT, sur 3 semaines</div></div>
     <div class="kpi"><small>Vagues</small><div class="v num">2</div><div class="d">une par temps fort, <em>dates à caler</em></div></div>
-    <div class="kpi"><small>Par institut</small><div class="v num">781 €</div><div class="d">HT par vague, répartis à parts égales</div></div>
-    <div class="kpi star"><small>Impressions prévues</small><div class="v num">2,5 M</div><div class="d">sur les 2 vagues</div></div>
+    <div class="kpi"><small>Par institut</small><div class="v num">300 € min.</div><div class="d">HT par vague, selon la taille de la zone</div></div>
+    <div class="kpi star"><small>Impressions prévues</small><div class="v num">3,8 M</div><div class="d">sur les 2 vagues</div></div>
     <div class="kpi"><small>Leviers</small><div class="v num">2</div><div class="d">YouTube et Drive-to-Store</div></div>
     <div class="kpi"><small>Instituts</small><div class="v num">16</div><div class="d">un ciblage par adresse</div></div>
     <div class="kpi"><small>Cible</small><div class="v num">25 à 55 ans</div><div class="d">femmes, autour de chaque institut</div></div>
@@ -574,7 +574,7 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
       <div class="zone"><b>Anglet</b><div class="tr"><div class="fl" style="width:20%"></div></div><span class="p">1 institut</span></div>
       <div class="zone"><b>Marseille</b><div class="tr"><div class="fl" style="width:20%"></div></div><span class="p">1 institut</span></div>
     </div>
-    <p class="note">Le même budget pour chaque institut : aucune zone ne prend le pas sur les autres.</p>
+    <p class="note">Le budget suit le nombre de femmes de chaque zone, avec un minimum par institut.</p>
   </div>
 </section>
 
@@ -604,7 +604,7 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
     </div>
   </div>
 
-  <h3 class="sub-t">Le parcours d'une cliente</h3>
+  <h3 class="sub-t">Le parcours d'une cliente <span class="muted" style="font-family:var(--f-text);font-size:13px;font-weight:500">· mêmes zones, même cible, mêmes semaines, même offre</span></h3>
   <div class="journey">
     <div class="jstep dk"><span class="lbl">Voir</span><div class="mini vid"><i class="v"></i><i></i><i></i></div><h4>Le spot sur YouTube</h4><p>Le temps fort, près de chez elle.</p></div>
     <div class="jarrow" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 24h24M28 16l8 8-8 8"/></svg></div>
@@ -633,7 +633,7 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
   </div>
   <div class="cond">
     <div class="card kp"><div class="g">1</div><div><h4>Les adresses exactes</h4><p>Chaque institut géolocalisé à son adresse, avec un rayon adapté à sa ville.</p></div></div>
-    <div class="card kp"><div class="g">2</div><div><h4>Un budget égal par institut</h4><p>781 € HT par vague et par institut : une lecture comparable d'une zone à l'autre.</p></div></div>
+    <div class="card kp"><div class="g">2</div><div><h4>Un budget à la taille de chaque zone</h4><p>Proportionnel au nombre de femmes, 300 € HT minimum par institut et par vague.</p></div></div>
     <div class="card kp"><div class="g">3</div><div><h4>Une offre claire</h4><p>Une offre par temps fort, la même dans le spot et dans la bannière.</p></div></div>
     <div class="card kp"><div class="g">4</div><div><h4>Un plan de taggage</h4><p>UTM par levier et par institut, pixel sur le site, clics de prise de rendez-vous suivis.</p></div></div>
   </div>
@@ -663,20 +663,8 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
   </div>
   <p class="note">5 km en grande ville, 10 km en ville moyenne, 15 km en ville plus petite. Lyon et Villeurbanne, comme Rouen et Isneauville, proches, partagent une zone sans doublon.</p>
 
-  <h3 class="sub-t">Pression par institut : deux exemples <span class="muted" style="font-family:var(--f-text);font-size:13px;font-weight:500">· estimations par vague, à confirmer par le forecast d'audience avant lancement</span></h3>
-  <div class="card">
-    <div class="tbl-scroll"><table class="tbl num">
-      <thead><tr><th>Par vague</th><th>Femmes 25 à 55 ans dans la zone</th><th>Impressions</th><th>Impressions par femme</th><th>Femmes touchées</th><th>Répétition moyenne</th></tr></thead>
-      <tbody>
-        <tr><td>Rouen · 5 km · 2 leviers</td><td>~48 000</td><td>78 125</td><td>1,6</td><td>~26 000 · 54 %</td><td>3,0</td></tr>
-        <tr><td>Rouen · 5 km · 1 levier, 3 vagues</td><td>~48 000</td><td>52 083</td><td>1,1</td><td>~17 400 · 36 %</td><td>3,0</td></tr>
-        <tr><td>Dieppe · 15 km · 2 leviers</td><td>~13 600</td><td>78 125</td><td>5,7</td><td>~10 900 · 80 %</td><td>7,2</td></tr>
-        <tr><td>Dieppe · 15 km · 1 levier, 3 vagues</td><td>~13 600</td><td>52 083</td><td>3,8</td><td>~10 900 · 80 %</td><td>4,8</td></tr>
-      </tbody>
-    </table></div>
-    <p class="note">Hypothèses : population Insee des communes, au prorata de leur surface dans le rayon, à plus ou moins 20 % ; 19 % de femmes de 25 à 55 ans ; 3 expositions par levier et par vague ; 80 % des femmes joignables au maximum.</p>
-    <p class="note">Repère de pilotage : une zone pèse quand la moitié des femmes voit la campagne 3 fois, soit environ 1,5 impression par femme et par vague.</p>
-  </div>
+  <div class="callout t" style="margin-top:18px"><div class="ic">1,5</div><div><h4>Notre repère pour peser</h4><p>La moitié des femmes de la zone voit la campagne 3 fois, soit environ 1,5 impression par femme et par vague. Toutes les zones le dépassent, détail dans les budgets.</p></div></div>
+  <p class="note">Estimations : population Insee des communes au prorata de leur surface dans le rayon, 19 % de femmes de 25 à 55 ans, 3 expositions par levier et par vague, 80 % des femmes joignables au maximum. À confirmer par le forecast d'audience avant lancement.</p>
 </section>
 
 <section class="block" id="planning">
@@ -718,19 +706,30 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
   </div>
 
   <div role="tabpanel" id="p1" aria-labelledby="t1">
-    <div class="sc-head"><h3>Deux leviers, deux vagues</h3><p>60 % notoriété, 40 % trafic, à chaque vague.</p></div>
+    <div class="sc-head"><h3>Deux leviers, budget réparti par zone</h3><p>Par vague : YouTube 7 500 € à CPM 6 €, Drive-to-Store 5 000 € à CPM 8 €.</p></div>
     <div class="card">
       <div class="tbl-scroll"><table class="tbl num">
-        <thead><tr><th>Vague</th><th>Levier</th><th>Budget</th><th>CPM</th><th>Impressions</th><th>Par institut</th></tr></thead>
+        <thead><tr><th>Zone</th><th>Femmes 25-55</th><th>Budget</th><th>YouTube</th><th>DTS</th><th>Par femme</th><th>Touchées</th><th>Répét.</th></tr></thead>
         <tbody>
-          <tr><td>Vague 1</td><td class="l">YouTube · InStream, Shorts, TV</td><td>7 500 €</td><td>10 €</td><td>750 000</td><td>469 € · 46 875 imp.</td></tr>
-          <tr><td>Vague 1</td><td class="l">Display Drive-to-Store</td><td>5 000 €</td><td>10 €</td><td>500 000</td><td>313 € · 31 250 imp.</td></tr>
-          <tr><td>Vague 2</td><td class="l">YouTube · InStream, Shorts, TV</td><td>7 500 €</td><td>10 €</td><td>750 000</td><td>469 € · 46 875 imp.</td></tr>
-          <tr><td>Vague 2</td><td class="l">Display Drive-to-Store</td><td>5 000 €</td><td>10 €</td><td>500 000</td><td>313 € · 31 250 imp.</td></tr>
-          <tr class="tot"><td>Total</td><td></td><td>25 000 €</td><td>10 €</td><td>2 500 000</td><td>1 563 € · 156 250 imp.</td></tr>
+          <tr><td class="l">Rouen et Isneauville · 2 instituts</td><td>~62 000</td><td>1 170 €</td><td>117 000</td><td>58 500</td><td>2,8</td><td>~46 200 · 75 %</td><td>3,8</td></tr>
+          <tr><td class="l">Évreux</td><td>~16 600</td><td>310 €</td><td>31 000</td><td>15 500</td><td>2,8</td><td>~12 300 · 74 %</td><td>3,8</td></tr>
+          <tr><td class="l">Amiens</td><td>~35 100</td><td>660 €</td><td>66 000</td><td>33 000</td><td>2,8</td><td>~26 100 · 74 %</td><td>3,8</td></tr>
+          <tr><td class="l">Le Havre</td><td>~41 700</td><td>790 €</td><td>79 000</td><td>39 500</td><td>2,8</td><td>~31 200 · 75 %</td><td>3,8</td></tr>
+          <tr><td class="l">Chartres</td><td>~20 800</td><td>390 €</td><td>39 000</td><td>19 500</td><td>2,8</td><td>~15 400 · 74 %</td><td>3,8</td></tr>
+          <tr><td class="l">Dieppe</td><td>~13 600</td><td>300 €</td><td>30 000</td><td>15 000</td><td>3,3</td><td>~10 900 · 80 %</td><td>4,1</td></tr>
+          <tr><td class="l">Montceau-les-Mines</td><td>~12 100</td><td>300 €</td><td>30 000</td><td>15 000</td><td>3,7</td><td>~9 700 · 80 %</td><td>4,6</td></tr>
+          <tr><td class="l">Lyon et Villeurbanne · 2 instituts</td><td>~156 000</td><td>2 970 €</td><td>297 000</td><td>148 500</td><td>2,9</td><td>~117 100 · 75 %</td><td>3,8</td></tr>
+          <tr><td class="l">Angers</td><td>~50 500</td><td>960 €</td><td>96 000</td><td>48 000</td><td>2,9</td><td>~37 900 · 75 %</td><td>3,8</td></tr>
+          <tr><td class="l">Rennes</td><td>~71 100</td><td>1 340 €</td><td>134 000</td><td>67 000</td><td>2,8</td><td>~53 000 · 75 %</td><td>3,8</td></tr>
+          <tr><td class="l">Anglet</td><td>~34 900</td><td>660 €</td><td>66 000</td><td>33 000</td><td>2,8</td><td>~26 100 · 75 %</td><td>3,8</td></tr>
+          <tr><td class="l">Chalon-sur-Saône</td><td>~18 700</td><td>350 €</td><td>35 000</td><td>17 500</td><td>2,8</td><td>~13 900 · 74 %</td><td>3,8</td></tr>
+          <tr><td class="l">Dijon</td><td>~51 400</td><td>970 €</td><td>97 000</td><td>48 500</td><td>2,8</td><td>~38 300 · 75 %</td><td>3,8</td></tr>
+          <tr><td class="l">Marseille</td><td>~70 500</td><td>1 330 €</td><td>133 000</td><td>66 500</td><td>2,8</td><td>~52 600 · 75 %</td><td>3,8</td></tr>
+          <tr class="tot"><td>Total par vague</td><td>~655 000</td><td>12 500 €</td><td>1 250 000</td><td>625 000</td><td>2,9</td><td>~491 000</td><td>3,8</td></tr>
         </tbody>
       </table></div>
     </div>
+    <p class="note">Mêmes montants sur la vague 2 : 25 000 € HT et 3 750 000 impressions au total. 60 % YouTube, 40 % Drive-to-Store dans chaque zone.</p>
   </div>
 
   <div role="tabpanel" id="p2" aria-labelledby="t2" hidden>
@@ -739,10 +738,10 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
       <div class="tbl-scroll"><table class="tbl num">
         <thead><tr><th>Levier</th><th>CPM</th><th>Impressions par vague</th><th>Par institut</th><th>Géoloc par institut</th><th>Mesure du trafic</th></tr></thead>
         <tbody>
-          <tr><td>YouTube</td><td>10 €</td><td>1 250 000</td><td>78 125</td><td class="l">Rayon autour de l'adresse</td><td class="l">Clics, visites du site</td></tr>
+          <tr><td>YouTube</td><td>6 €</td><td>2 083 333</td><td>130 208</td><td class="l">Rayon autour de l'adresse</td><td class="l">Clics, visites du site</td></tr>
           <tr><td>cTV</td><td>30 €</td><td>416 667</td><td>26 042</td><td class="l">Codes postaux de la zone</td><td class="l">Visites du site des foyers exposés, sans clic</td></tr>
           <tr><td>Display IAB</td><td>6 €</td><td>2 083 333</td><td>130 208</td><td class="l">Rayon ou codes postaux</td><td class="l">Clics, CTR, visites du site</td></tr>
-          <tr><td>Display Drive-to-Store</td><td>10 €</td><td>1 250 000</td><td>78 125</td><td class="l">Rayon autour de l'adresse</td><td class="l">Visites en institut constatées</td></tr>
+          <tr><td>Display Drive-to-Store</td><td>8 €</td><td>1 562 500</td><td>97 656</td><td class="l">Rayon autour de l'adresse</td><td class="l">Visites en institut constatées</td></tr>
         </tbody>
       </table></div>
     </div>
@@ -755,40 +754,40 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
       <div class="tbl-scroll"><table class="tbl num">
         <thead><tr><th>Levier seul</th><th>Budget par vague</th><th>CPM</th><th>Impressions par vague</th><th>Par institut et par vague</th><th>Total 3 vagues</th></tr></thead>
         <tbody>
-          <tr><td>YouTube</td><td>8 333 €</td><td>10 €</td><td>833 333</td><td>521 € · 52 083 imp.</td><td>2 500 000</td></tr>
-          <tr><td>Display Drive-to-Store</td><td>8 333 €</td><td>10 €</td><td>833 333</td><td>521 € · 52 083 imp.</td><td>2 500 000</td></tr>
+          <tr><td>YouTube</td><td>8 333 €</td><td>6 €</td><td>1 388 889</td><td>521 € · 86 806 imp.</td><td>4 166 667</td></tr>
+          <tr><td>Display Drive-to-Store</td><td>8 333 €</td><td>8 €</td><td>1 041 667</td><td>521 € · 65 104 imp.</td><td>3 125 000</td></tr>
         </tbody>
       </table></div>
     </div>
-    <p class="note">Même volume total que la recommandation, mais un tiers de pression en moins à chaque vague, et un seul des deux objectifs couvert.</p>
+    <p class="note">Un tiers de budget en moins à chaque vague, et un seul des deux objectifs couvert.</p>
   </div>
   <div role="tabpanel" id="p4" aria-labelledby="t4" hidden>
-    <div class="sc-head"><h3>YouTube seul, budget réparti par zone</h3><p>Par vague : 3 semaines, 12 500 € HT, CPM 10 €.</p></div>
+    <div class="sc-head"><h3>YouTube seul, budget réparti par zone</h3><p>Par vague : 3 semaines, 12 500 € HT, CPM 6 €.</p></div>
     <div class="card">
       <div class="tbl-scroll"><table class="tbl num">
-        <thead><tr><th>Zone</th><th>Femmes 25-55</th><th>Budget</th><th>Impressions</th><th>Imp. par femme</th><th>Touchées</th><th>Répét.</th></tr></thead>
+        <thead><tr><th>Zone</th><th>Femmes 25-55</th><th>Budget</th><th>Impressions</th><th>Par institut</th><th>Par femme</th><th>Touchées</th><th>Répét.</th></tr></thead>
         <tbody>
-<tr><td class="l">Rouen et Isneauville · 2 instituts</td><td>~62 000</td><td>1 170 €</td><td>117 000</td><td>1,9</td><td>~39 000 · 63 %</td><td>3,0</td></tr>
-<tr><td class="l">Évreux</td><td>~16 600</td><td>310 €</td><td>31 000</td><td>1,9</td><td>~10 300 · 62 %</td><td>3,0</td></tr>
-<tr><td class="l">Amiens</td><td>~35 100</td><td>660 €</td><td>66 000</td><td>1,9</td><td>~22 000 · 63 %</td><td>3,0</td></tr>
-<tr><td class="l">Le Havre</td><td>~41 700</td><td>790 €</td><td>79 000</td><td>1,9</td><td>~26 300 · 63 %</td><td>3,0</td></tr>
-<tr><td class="l">Chartres</td><td>~20 800</td><td>390 €</td><td>39 000</td><td>1,9</td><td>~13 000 · 63 %</td><td>3,0</td></tr>
-<tr><td class="l">Dieppe</td><td>~13 600</td><td>300 €</td><td>30 000</td><td>2,2</td><td>~10 000 · 73 %</td><td>3,0</td></tr>
-<tr><td class="l">Montceau-les-Mines</td><td>~12 100</td><td>300 €</td><td>30 000</td><td>2,5</td><td>~9 700 · 80 %</td><td>3,1</td></tr>
-<tr><td class="l">Lyon et Villeurbanne · 2 instituts</td><td>~156 000</td><td>2 970 €</td><td>297 000</td><td>1,9</td><td>~99 000 · 63 %</td><td>3,0</td></tr>
-<tr><td class="l">Angers</td><td>~50 500</td><td>960 €</td><td>96 000</td><td>1,9</td><td>~32 000 · 63 %</td><td>3,0</td></tr>
-<tr><td class="l">Rennes</td><td>~71 100</td><td>1 340 €</td><td>134 000</td><td>1,9</td><td>~44 700 · 63 %</td><td>3,0</td></tr>
-<tr><td class="l">Anglet</td><td>~34 900</td><td>660 €</td><td>66 000</td><td>1,9</td><td>~22 000 · 63 %</td><td>3,0</td></tr>
-<tr><td class="l">Chalon-sur-Saône</td><td>~18 700</td><td>350 €</td><td>35 000</td><td>1,9</td><td>~11 700 · 62 %</td><td>3,0</td></tr>
-<tr><td class="l">Dijon</td><td>~51 400</td><td>970 €</td><td>97 000</td><td>1,9</td><td>~32 300 · 63 %</td><td>3,0</td></tr>
-<tr><td class="l">Marseille</td><td>~70 500</td><td>1 330 €</td><td>133 000</td><td>1,9</td><td>~44 300 · 63 %</td><td>3,0</td></tr>
-          <tr class="tot"><td>Total par vague</td><td>~655 000</td><td>12 500 €</td><td>1 250 000</td><td>1,9</td><td>~416 000</td><td>3,0</td></tr>
+          <tr><td class="l">Rouen et Isneauville · 2 instituts</td><td>~62 000</td><td>1 170 €</td><td>195 000</td><td>97 500</td><td>3,1</td><td>~49 600 · 80 %</td><td>3,9</td></tr>
+          <tr><td class="l">Évreux</td><td>~16 600</td><td>310 €</td><td>51 667</td><td>51 667</td><td>3,1</td><td>~13 300 · 80 %</td><td>3,9</td></tr>
+          <tr><td class="l">Amiens</td><td>~35 100</td><td>660 €</td><td>110 000</td><td>110 000</td><td>3,1</td><td>~28 100 · 80 %</td><td>3,9</td></tr>
+          <tr><td class="l">Le Havre</td><td>~41 700</td><td>790 €</td><td>131 667</td><td>131 667</td><td>3,2</td><td>~33 400 · 80 %</td><td>3,9</td></tr>
+          <tr><td class="l">Chartres</td><td>~20 800</td><td>390 €</td><td>65 000</td><td>65 000</td><td>3,1</td><td>~16 600 · 80 %</td><td>3,9</td></tr>
+          <tr><td class="l">Dieppe</td><td>~13 600</td><td>300 €</td><td>50 000</td><td>50 000</td><td>3,7</td><td>~10 900 · 80 %</td><td>4,6</td></tr>
+          <tr><td class="l">Montceau-les-Mines</td><td>~12 100</td><td>300 €</td><td>50 000</td><td>50 000</td><td>4,1</td><td>~9 700 · 80 %</td><td>5,2</td></tr>
+          <tr><td class="l">Lyon et Villeurbanne · 2 instituts</td><td>~156 000</td><td>2 970 €</td><td>495 000</td><td>247 500</td><td>3,2</td><td>~124 800 · 80 %</td><td>4,0</td></tr>
+          <tr><td class="l">Angers</td><td>~50 500</td><td>960 €</td><td>160 000</td><td>160 000</td><td>3,2</td><td>~40 400 · 80 %</td><td>4,0</td></tr>
+          <tr><td class="l">Rennes</td><td>~71 100</td><td>1 340 €</td><td>223 333</td><td>223 333</td><td>3,1</td><td>~56 900 · 80 %</td><td>3,9</td></tr>
+          <tr><td class="l">Anglet</td><td>~34 900</td><td>660 €</td><td>110 000</td><td>110 000</td><td>3,2</td><td>~27 900 · 80 %</td><td>3,9</td></tr>
+          <tr><td class="l">Chalon-sur-Saône</td><td>~18 700</td><td>350 €</td><td>58 333</td><td>58 333</td><td>3,1</td><td>~15 000 · 80 %</td><td>3,9</td></tr>
+          <tr><td class="l">Dijon</td><td>~51 400</td><td>970 €</td><td>161 667</td><td>161 667</td><td>3,1</td><td>~41 100 · 80 %</td><td>3,9</td></tr>
+          <tr><td class="l">Marseille</td><td>~70 500</td><td>1 330 €</td><td>221 667</td><td>221 667</td><td>3,1</td><td>~56 400 · 80 %</td><td>3,9</td></tr>
+          <tr class="tot"><td>Total par vague</td><td>~655 000</td><td>12 500 €</td><td>2 083 333</td><td></td><td>3,2</td><td>~524 000</td><td>4,0</td></tr>
         </tbody>
       </table></div>
     </div>
-    <p class="note">Budget proportionnel au nombre de femmes de chaque zone, 300 € HT minimum par institut et par vague. Mêmes montants sur la vague 2 : 25 000 € HT et 2,5 M d'impressions au total.</p>
-    <p class="note">Chaque zone dépasse le repère de 1,5 impression par femme. Zones proches regroupées sans doublon. Estimations à confirmer par le forecast d'audience.</p>
+    <p class="note">Mêmes montants sur la vague 2 : 25 000 € HT et 4 166 667 impressions au total. Toutes les zones atteignent le plafond de 80 % de femmes touchées : la répétition monte autour de 4.</p>
   </div>
+
   <p class="note">Budgets HT, hors création. CPM tout compris : achat média, data de ciblage, frais techniques, pilotage et reporting. Les volumes sont des prévisions de diffusion.</p>
 </section>
 
@@ -888,7 +887,7 @@ a.ct:hover,a.ct:focus-visible{background:rgba(255,255,255,.12);transform:transla
     <h2>Pourquoi ce dispositif, et comment démarrer</h2>
     <div class="cols">
       <div class="ccol"><div class="g">●</div><h4>Deux objectifs, deux leviers</h4><p><b>YouTube</b> fait connaître, le <b>Drive-to-Store</b> fait venir.</p></div>
-      <div class="ccol"><div class="g">■</div><h4>Un budget qui pèse</h4><p><b>781 € par institut</b> et par vague, sans dispersion.</p></div>
+      <div class="ccol"><div class="g">■</div><h4>Un budget qui pèse</h4><p><b>Au-dessus du repère</b> dans chaque zone, sans dispersion.</p></div>
       <div class="ccol"><div class="g">◆</div><h4>Un trafic mesuré</h4><p><b>Visites en institut</b> lues zone par zone.</p></div>
     </div>
     <div class="steps-title">Pour lancer la première vague</div>
